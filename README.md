@@ -22,17 +22,18 @@
 ## ⚙️ 快速开始
 ### 克隆仓库并进入项目
 ```bash
-git clone https://github.com/web3cryptoguy/X_monitor.git
+git clone https://github.com/goodge123/X_monitor.git
 cd X_monitor
 ```
 
 ### 安装依赖
 ```bash
+python -m venv .venv
 # linux / macOS / WSL
-./install.sh
-
-# Windows Powershell（以管理员身份运行）
-powershell -ExecutionPolicy Bypass -File .\install.ps1
+source .venv/bin/activate
+# Windows PowerShell
+# .venv\Scripts\Activate.ps1
+pip install -r requirements.txt
 ```
 
 ### 创建配置文件并填入实际值
